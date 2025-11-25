@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShapeKit</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hamburger Menu -->
+    <button id="hamburgerBtn" class="hamburger-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    
+    <!-- Dropdown Menu -->
+    <div id="dropdownMenu" class="dropdown-menu">
+        <ul id="modelList" class="model-list">
+            <!-- Models will be added here -->
+        </ul>
+    </div>
+    
+    <!-- Floating Elements -->
+    <h1 class="floating-title">ShapeKit</h1>
+    <button id="explodeBtn" class="floating-btn btn-primary" disabled>
+        Solution
+    </button>
+    
+    <!-- Viewer Container -->
+    <div class="viewer-container">
+        <canvas id="canvas"></canvas>
+        <div class="error-message" id="errorMessage" style="display: none;"></div>
+        <div class="loading" id="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Loading model...</p>
+        </div>
+    </div>
+    
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.162.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="viewer.js"></script>
+    <script type="module" src="models-config.js"></script>
+</body>
+</html>
+
